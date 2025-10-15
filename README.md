@@ -39,11 +39,11 @@ Features / Steps
 - keranjang_user (dictionary) → Menyimpan barang (key) dan harga (value).
 - Fungsi-fungsi utama:
   - tambah_barang()
-	- hapus_barang()
-	- tampilkan_keranjang()
-	- total_belanja()
-	- menu_utama()
-	- if __name__ == "__main__": menu_utama() untuk menjalankan program.
+  - hapus_barang()
+  - tampilkan_keranjang()
+  - total_belanja()
+  - menu_utama()
+  - if __name__ == "__main__": menu_utama() untuk menjalankan program.
 
 ---
 
