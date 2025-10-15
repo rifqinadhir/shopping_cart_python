@@ -1,4 +1,4 @@
-# **Shopping Cart Program with Python**
+# **Interactive Shopping Cart Console Application**
 
 ---
 
